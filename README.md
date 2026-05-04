@@ -125,7 +125,7 @@ We believe in **clean architecture, scalable systems, and collaborative developm
 ## 📫 Connect With Us
 
 🌐 Website: https://latrics.com
-📍 India | USA | Global Operations
+📍 India
 
 ---
 
